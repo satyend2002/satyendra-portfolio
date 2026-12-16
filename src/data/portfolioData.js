@@ -58,33 +58,24 @@ export const portfolioData = {
   demo: "https://shopzone-frontend-e0k2.onrender.com/?utm_source=chatgpt.com",
 },
         
-        {
-            title: "Pharmacy Management System",
-            description:
-                "A Pharmacy Management System built using Python for managing medicines, inventory, billing, customers, and sales records efficiently.",
 
-            tech: ["Python", "Flask", "MySQL", "SQLAlchemy"],
-
-            github: "https://github.com/satyend2002",
-
-        },
-
-        {
-            title: "Flask REST API with JWT Authentication",
-            description:
-                "RESTful API built using Flask with JWT Authentication, CRUD operations, SQLAlchemy ORM, and MySQL database integration.",
-
-            tech: [
-                "Flask",
-                "REST API",
-                "JWT",
-                "SQLAlchemy",
-                "MySQL",
-            ],
-
-            github:
-                "https://github.com/satyend2002/Flask-REST-API-with-JWT-Authentication-and-CRUD-Operations",
-
-        },
+       {
+  title: "Healthcare Management System – Backend REST API",
+  description:
+    "Backend REST API that digitizes hospital operations, managing patients, doctors, departments, appointments, prescriptions, medicines, and medical records. Features JWT authentication with access and refresh tokens, role-based access control for Admin, Doctor, Receptionist, and User roles, and pagination, search, filtering, and sorting. Built on a layered architecture (Models → Schemas → Repositories → Services → Resources → Blueprints) and documented with Swagger/OpenAPI.",
+  tech: [
+    "Python",
+    "Flask",
+    "Flask-RESTful",
+    "MySQL",
+    "SQLAlchemy",
+    "Marshmallow",
+    "JWT",
+    "Pytest",
+    "Swagger",
+    "Docker",
+  ],
+  github: "https://github.com/satyend2002/healthcare_management_api",
+},
     ],
 };
