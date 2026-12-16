@@ -16,8 +16,8 @@ const Projects = () => {
                 </h2>
 
                 <p className="text-center text-gray-400 mt-6 max-w-3xl mx-auto">
-                    These are some of my featured backend projects built using Python,
-                    Flask, Django, SQLAlchemy, MySQL and REST APIs.
+                    These are some of my featured projects built using Python, Flask, Django,
+                    Django REST Framework, React.js, SQL databases and REST APIs.
                 </p>
 
                 <div className="grid md:grid-cols-2 gap-8 mt-16">
