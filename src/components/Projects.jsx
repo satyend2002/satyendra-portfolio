@@ -1,5 +1,4 @@
 // export default Projects;
-
 import { portfolioData } from "../data/portfolioData";
 import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
 
@@ -33,6 +32,12 @@ const Projects = () => {
                                 {project.title}
                             </h3>
 
+                            {project.note && (
+                                <p className="text-sm text-gray-400 mt-2 italic">
+                                    {project.note}
+                                </p>
+                            )}
+
                             <p className="text-gray-300 mt-5 leading-7">
                                 {project.description}
                             </p>
@@ -52,29 +57,35 @@ const Projects = () => {
 
                             </div>
 
-                            <div className="flex gap-5 mt-8">
+                            {(project.github || project.demo) && (
+                                <div className="flex gap-5 mt-8">
 
-                                <a
-                                    href={project.github}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className="flex items-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-black font-semibold px-5 py-3 rounded-lg transition"
-                                >
-                                    <FaGithub />
-                                    GitHub
-                                </a>
+                                    {project.github && (
+                                        <a
+                                            href={project.github}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            className="flex items-center gap-2 bg-cyan-500 hover:bg-cyan-400 text-black font-semibold px-5 py-3 rounded-lg transition"
+                                        >
+                                            <FaGithub />
+                                            GitHub
+                                        </a>
+                                    )}
 
-                                <a
-                                    href={project.demo}
-                                    target="_blank"
-                                    rel="noreferrer"
-                                    className="flex items-center gap-2 border border-cyan-400 hover:bg-cyan-400 hover:text-black px-5 py-3 rounded-lg transition"
-                                >
-                                    <FaExternalLinkAlt />
-                                    Live Demo
-                                </a>
+                                    {project.demo && (
+                                        <a
+                                            href={project.demo}
+                                            target="_blank"
+                                            rel="noreferrer"
+                                            className="flex items-center gap-2 border border-cyan-400 hover:bg-cyan-400 hover:text-black px-5 py-3 rounded-lg transition"
+                                        >
+                                            <FaExternalLinkAlt />
+                                            Live Demo
+                                        </a>
+                                    )}
 
-                            </div>
+                                </div>
+                            )}
 
                         </div>
 
