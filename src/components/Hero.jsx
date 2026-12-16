@@ -119,7 +119,7 @@ const Hero = () => {
               <h2 className="text-4xl font-bold text-cyan-400">
                 {portfolioData.stats.experience}
               </h2>
-              <p className="text-gray-400 mt-2">Years Learning</p>
+              <p className="text-gray-400 mt-2">Years Experience</p>
             </div>
 
             <div>
