@@ -51,7 +51,7 @@ const Hero = () => {
           {/* Buttons */}
           <div className="flex flex-wrap gap-5 mt-10">
             <a
-            href="/Satyendra_Dwivedi (2).pdf"
+            href="/resume.pdf"
             download="Satyendra_Dwivedi_Resume.pdf"
             target="_blank"
             rel="noreferrer"
