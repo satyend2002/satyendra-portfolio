@@ -40,7 +40,22 @@ export const portfolioData = {
     ],
 
     projects: [
-
+        {
+      title: "AI-Powered Chatbot – RAG & Multi-Agent Assistant",
+      description:
+        "Context-aware AI chatbot built at Cognizant using LangChain and the OpenAI API, with prompt engineering and chat memory for multi-turn conversations. Implements a RAG pipeline (document chunking, embeddings, retrieval) to improve answer accuracy and reduce hallucinations, and uses LangGraph multi-agent workflows to route queries across document Q&A, general, and fallback agents. Exposed through JWT-secured Django REST APIs, tested with Pytest, and containerized with Docker.",
+      tech: [
+        "Python",
+        "LangChain",
+        "LangGraph",
+        "OpenAI API",
+        "RAG",
+        "Django REST Framework",
+        "JWT",
+        "Pytest",
+        "Docker",
+      ],
+        },
         {
   title: "ShopZone – Full Stack E-Commerce Application",
   description:
