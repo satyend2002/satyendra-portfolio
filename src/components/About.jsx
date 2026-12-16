@@ -24,9 +24,10 @@ const About = () => {
                 <div className="w-24 h-1 bg-cyan-400 mx-auto mt-5 rounded-full"></div>
 
                 <p className="text-center text-gray-400 mt-5 max-w-3xl mx-auto text-lg leading-8">
-                    I am a passionate Python Backend Developer with experience in
-                    Flask, Django, REST APIs, SQLAlchemy and MySQL. I enjoy solving
-                    real-world problems and building scalable backend applications.
+                    I am a Python Backend Developer with over a year of experience building secure,
+                    scalable REST APIs with FastAPI, Flask, and Django REST Framework. I enjoy solving
+                    real-world problems, from role-based access control and concurrency-safe checkout
+                    flows to AI chatbots powered by RAG and multi-agent workflows.
                 </p>
 
                 <div className="grid md:grid-cols-2 gap-10 mt-20 items-stretch">
