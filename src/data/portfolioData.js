@@ -40,6 +40,24 @@ export const portfolioData = {
     ],
 
     projects: [
+
+        {
+  title: "ShopZone – Full Stack E-Commerce Application",
+  description:
+    "Role-based e-commerce platform with separate customer, vendor, and admin experiences. Features JWT authentication with RBAC, vendor product and inventory management with sales stats, order tracking, and a concurrency-safe checkout built with transaction.atomic() and select_for_update().",
+  tech: [
+    "React.js",
+    "Django REST Framework",
+    "Axios",
+    "JWT",
+    "RBAC",
+    "PostgreSQL",
+    "Render",
+  ],
+  github: "https://github.com/satyend2002/ShopZone",
+  demo: "https://shopzone-frontend-e0k2.onrender.com/?utm_source=chatgpt.com",
+},
+        
         {
             title: "Pharmacy Management System",
             description:
