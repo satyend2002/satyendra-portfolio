@@ -35,6 +35,8 @@ const Hero = () => {
               2000,
               "Django Developer",
               2000,
+              "FatAPI Developer",
+              2000,
               "REST API Developer",
               2000,
             ]}
