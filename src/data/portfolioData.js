@@ -67,7 +67,6 @@ export const portfolioData = {
 
             github: "https://github.com/satyend2002",
 
-            demo: "#",
         },
 
         {
@@ -86,7 +85,6 @@ export const portfolioData = {
             github:
                 "https://github.com/satyend2002/Flask-REST-API-with-JWT-Authentication-and-CRUD-Operations",
 
-            demo: "#",
         },
     ],
 };
