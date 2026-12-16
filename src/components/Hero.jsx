@@ -51,14 +51,15 @@ const Hero = () => {
           {/* Buttons */}
           <div className="flex flex-wrap gap-5 mt-10">
             <a
-              href={portfolioData.personal.resume}
-              target="_blank"
-              rel="noreferrer"
-              className="flex items-center gap-3 bg-cyan-500 hover:bg-cyan-400 px-7 py-4 rounded-lg font-semibold transition duration-300"
-            >
-              <FaDownload />
-              Download Resume
-            </a>
+            href="/Satyendra_Dwivedi(2).pdf"
+            download="Satyendra_Dwivedi_Resume.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="flex items-center gap-3 bg-cyan-500 hover:bg-cyan-400 px-7 py-4 rounded-lg font-semibold transition duration-300"
+          >
+            <FaDownload />
+            Download Resume
+          </a>
 
             <Link
               to="contact"
