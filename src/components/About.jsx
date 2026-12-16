@@ -58,17 +58,18 @@ const About = () => {
 
                             <p className="mt-8 text-gray-300 leading-9 text-lg">
 
-                                I am a passionate
+                                I am a
                                 <span className="text-cyan-400 font-semibold">
                                     {" "}Python Backend Developer{" "}
                                 </span>
-
-                                with experience in Flask, Django, REST APIs,
-                                SQLAlchemy and MySQL. I enjoy solving real-world
-                                problems and building scalable backend applications.
-
+                            
+                                with over a year of experience building secure, scalable REST APIs
+                                with FastAPI, Flask, and Django REST Framework. I enjoy solving
+                                real-world problems, from role-based access control and
+                                concurrency-safe checkout flows to AI chatbots powered by RAG and
+                                multi-agent workflows.
+                            
                             </p>
-
                             <div className="grid grid-cols-2 gap-5 mt-10">
 
                                 <div className="bg-slate-900 rounded-xl p-5 border border-slate-700">
@@ -219,9 +220,9 @@ const About = () => {
                         <div className="mt-10 bg-slate-900 border border-slate-700 rounded-xl p-6">
 
                             <p className="text-gray-300 leading-8 text-lg">
-                                🚀 Passionate about backend development and building secure,
-                                scalable and high-performance applications using Python,
-                                Flask, Django and REST APIs.
+                                🚀 Passionate about backend development and building secure, scalable,
+                                high-performance applications using Python, FastAPI, Flask, Django and REST APIs, 
+                                with a growing focus on AI-powered systems using LangChain and RAG.
                             </p>
 
                         </div>
