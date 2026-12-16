@@ -7,7 +7,7 @@ export const portfolioData = {
 
         profileImage: "/profile.png",
     
-        resume: "/resume.pdf",
+        resume: "/Satyendra_Dwivedi_Resume.pdf(2)",
 
         email: "satyend2002@gmail.com",
 
