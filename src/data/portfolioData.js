@@ -1,11 +1,11 @@
 export const portfolioData = {
     personal: {
-        name: "Satyendra Dwivedi",
-        role: "Python Backend Developer",
-        description:
-            "Passionate Python Backend Developer with hands-on experience in FastAPI, Flask, Django, REST APIs, SQLAlchemy, MySQL, and Git. I enjoy building scalable backend applications and continuously learning modern technologies.",
+    name: "Satyendra Dwivedi",
+    role: "Python Backend Developer",
+    description:
+        "Python Backend Developer with 1+ years of experience building secure, scalable REST APIs using FastAPI, Flask, and Django REST Framework. I specialize in JWT authentication, role-based access control, and database design with MySQL and PostgreSQL, and I build AI-powered applications with LangChain, LangGraph, and RAG.",
 
-        profileImage: "/profile.png",
+    profileImage: "/profile.png",
 
         resume: "/resume.pdf",
 
