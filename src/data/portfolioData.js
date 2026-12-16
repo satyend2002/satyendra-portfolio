@@ -42,6 +42,25 @@ export const portfolioData = {
 
     projects: [
         {
+    title: "AI-Powered Chatbot – RAG & Multi-Agent Assistant",
+    note: "Personal project · RAG & LangGraph multi-agent API",
+    description:
+        "Context-aware AI chatbot using LangChain and the OpenAI API, with prompt engineering and chat memory for multi-turn conversations. Implements a RAG pipeline (document chunking, embeddings, retrieval) to improve answer accuracy and reduce hallucinations, and uses LangGraph multi-agent workflows to route queries across document Q&A, general, and fallback agents. Exposed through FastAPI REST APIs secured with JWT (access and refresh tokens) and role-based access control, tested with Pytest, and containerized with Docker.",
+    tech: [
+        "Python",
+        "FastAPI",
+        "LangChain",
+        "LangGraph",
+        "OpenAI API",
+        "RAG",
+        "FAISS",
+        "JWT",
+        "Pytest",
+        "Docker",
+    ],
+    github: "https://github.com/satyend2002/fastapi-rag-chatbot",
+},
+        {
             title: "AI-Powered Chatbot – RAG & Multi-Agent Assistant",
             note: "Professional project · Cognizant",
             description:
